@@ -1,0 +1,11 @@
+services:
+  redis:
+    image: redis:latest
+
+  postgres:
+    image: postgres:latest
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_PASSWORD: "@Avni99"
+      POSTGRES_DB: "index_ai"

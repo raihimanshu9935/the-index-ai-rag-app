@@ -1,0 +1,38 @@
+{
+  "name": "worker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx --watch src/index.ts",
+    "build": "tsc -b",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@repo/typescript-config": "workspace:*",
+    "@types/jsdom": "^27.0.0",
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.943.0",
+    "@aws-sdk/s3-request-presigner": "^3.943.0",
+    "@mozilla/readability": "^0.6.0",
+    "@repo/db": "workspace:*",
+    "@repo/embedder": "workspace:*",
+    "@repo/redis": "workspace:*",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.44.7",
+    "jsdom": "^27.2.0",
+    "langchain": "^1.0.4",
+    "nodejs-whisper": "^0.2.9",
+    "pdf-parse": "^2.4.5",
+    "playwright": "^1.57.0",
+    "puppeteer": "^24.30.0"
+  }
+}
